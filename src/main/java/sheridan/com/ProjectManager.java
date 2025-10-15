@@ -3,6 +3,7 @@ package sheridan.com;
 public class ProjectManager {
     public class DiscountCalculator {
 
+    // calculates discount using original price
     public static double calculateDiscount(double originalPrice, double discountPercent) {
         if (originalPrice <= 0 || discountPercent < 0 || discountPercent > 100) {
             throw new IllegalArgumentException("Invalid input values.");
